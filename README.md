@@ -1,40 +1,40 @@
-# HabboConcept - Modern Fansite UI
+# HabboConcept - Official Homepage Redesign
 
-This is a modern, dark-themed fansite concept for Habbo. Built with React + Vite to be super fast and clean. It's not just a home page, it's a full hotel experience with News, Photos, Rooms, and Staff directories.
+HabboConcept is a modern, high-performance redesign of the official Habbo homepage. Built with React and Vite, this project serves as a premium UI/UX overhaul focusing on a sleek dark aesthetic and smooth hotel transitions.
 
 ## Previews
 
-Check out how the hotel looks:
+<div align="center">
+  <h3>Home Page</h3>
+  <img src="repo/images/home.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
 
-### Home Page
-![Home](repo/images/home.png)
+  <h3>News & Articles</h3>
+  <img src="repo/images/news.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
 
-### News & Articles
-![News](repo/images/news.png)
+  <h3>Photo Gallery</h3>
+  <img src="repo/images/photos.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
 
-### Photo Gallery
-![Photos](repo/images/photos.png)
+  <h3>Fansites Directory</h3>
+  <img src="repo/images/fansite.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
 
-### Fansites Directory
-![Fansites](repo/images/fansite.png)
+  <h3>Staff Team</h3>
+  <img src="repo/images/staff.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
+</div>
 
-### Staff Team
-![Staff](repo/images/staff.png)
+## Technical Stack
+*   **React + Vite**: High-performance development and optimized builds.
+*   **Lucide React**: Professional vector icons for a crisp UI.
+*   **Vanilla CSS**: Custom styling with CSS variables for maximum performance.
+*   **React Router**: Seamless, single-page navigation.
 
-## Tech Stuff
-*   **React + Vite** - cuz its fast as hell
-*   **Lucide React** - for those crisp icons (u need this or icons wont show up lol)
-*   **Vanilla CSS** - keeping it real, no tailwind clutter here
-*   **React Router** - for smooth hotel transitions
-
-## How to run this locally
-1. Clone the repo
-2. Run `npm install` (dont forget this part)
-3. Run `npm run dev` to start the local hotel
-4. Open `http://localhost:5173` and enjoy
+## Local Development
+1. Clone the repository.
+2. Run `npm install` to install dependencies.
+3. Run `npm run dev` to launch the local environment.
+4. Access the site via `http://localhost:5173`.
 
 ## Deployment
-U can just run `npm run build` and throw the `dist` folder to Vercel, Netlify or whatever u use. Its a static site basically.
+Build the production-ready bundle using `npm run build`. The generated `dist` folder can be deployed to any static hosting provider such as Vercel, Netlify, or GitHub Pages.
 
 ---
-*HabboConcept is a non-commercial project and not affiliated with Sulake.*
+*HabboConcept is a non-commercial project and not affiliated with Sulake. This is a design concept for the official Habbo homepage.*
