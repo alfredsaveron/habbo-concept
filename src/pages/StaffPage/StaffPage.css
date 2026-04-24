@@ -1,0 +1,142 @@
+.staff-page {
+  padding: 40px 0 80px 0;
+  background-color: var(--bg-main);
+  width: 100%;
+}
+
+.staff-page .main-container {
+  display: flex;
+  gap: 30px;
+}
+
+.staff-header-section {
+  margin-bottom: 30px;
+}
+
+.staff-header-section h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.staff-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.staff-category-box {
+  background-color: #101010;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.category-header {
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.staff-badge-icon img {
+  width: 31px;
+  height: 31px;
+  object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.5));
+}
+
+.staff-grid {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 15px;
+}
+
+.staff-card {
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 12px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.03);
+  transition: transform 0.2s;
+}
+
+.staff-card:hover {
+  transform: translateY(-3px);
+  background-color: #222;
+}
+
+.staff-avatar-container {
+  width: 44px;
+  height: 44px;
+  background-color: #101010;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  flex-shrink: 0;
+}
+
+.staff-avatar-container img {
+  width: 55px;
+  margin-top: 5px;
+}
+
+.staff-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.staff-name {
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.staff-role {
+  color: #666;
+  font-size: 0.8rem;
+  margin-top: 1px;
+}
+
+.sidebar-box {
+  background-color: #101010;
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-info-text {
+  color: #a0a0a0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.recognition-content {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+
+.side-badge {
+  width: 31px;
+  height: 31px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+@media (max-width: 992px) {
+  .staff-page .main-container {
+    flex-direction: column;
+  }
+}

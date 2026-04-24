@@ -1,0 +1,145 @@
+.photos-page {
+  background-color: var(--bg-main);
+  width: 100%;
+}
+
+.photos-hero {
+  background-color: transparent; 
+  padding: 60px 0;
+}
+
+.photos-hero-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-iso-img {
+  width: 232px;
+  height: 164px;
+  object-fit: contain;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,0.5));
+}
+
+.photos-hero-right h1 {
+  font-size: 2.2rem;
+  color: #fff;
+  margin-bottom: 10px;
+  letter-spacing: -0.5px;
+}
+
+.photos-hero-right p {
+  color: #a0a0a0;
+  font-size: 1.1rem;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+.hero-divider {
+  width: 100%;
+  height: 1px;
+  background-color: rgba(255,255,255,0.1);
+  margin-top: 30px;
+}
+
+.photos-grid-section {
+  padding: 60px 0;
+}
+
+.photos-grid-four {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.photo-card {
+  background-color: #101010;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: transform 0.2s;
+  cursor: pointer;
+}
+
+.photo-card:hover {
+  transform: translateY(-5px);
+}
+
+.photo-main-img {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1/1;
+  background-color: #000;
+}
+
+.photo-main-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+  padding: 10px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.photo-likes {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.photo-footer {
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #101010;
+}
+
+.photo-user-avatar-head {
+  width: 40px;
+  height: 40px;
+  background-color: #222;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.1);
+  flex-shrink: 0;
+}
+
+.photo-user-avatar-head img {
+  width: 60px;
+  margin-top: 2px;
+}
+
+.photo-username {
+  color: #ccc;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .photos-hero-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .photos-hero-right p {
+    margin: 0 auto;
+  }
+}

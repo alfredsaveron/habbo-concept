@@ -1,0 +1,99 @@
+.hero-banner {
+  width: 100%;
+  height: 160px;
+  background-image: linear-gradient(rgba(16, 16, 16, 0.8), rgba(16, 16, 16, 0.8)), url('../../assets/topbar_bg.png');
+  background-color: #101010;
+  background-size: cover;
+  background-position: center center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  border-bottom: 2px solid #000;
+}
+
+.hero-banner-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.banner-left {
+  display: flex;
+  align-items: center;
+}
+
+.banner-logo {
+  width: 280px;
+  height: auto;
+  filter: drop-shadow(0px 3px 5px rgba(0, 0, 0, 0.6));
+  transition: transform 0.2s;
+}
+
+.banner-logo:hover {
+  transform: scale(1.02);
+}
+
+.banner-right {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.online-stats {
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 8px 16px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.online-icon {
+  font-size: 0.9rem;
+}
+
+.hero-logo h1 {
+  color: #fff;
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.online-text {
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.btn-register-green {
+  background-color: #5cb85c;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.2), 0 2px 5px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn-register-green:hover {
+  background-color: #4cae4c;
+}
+
+.btn-register-green:active {
+  transform: translateY(2px);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.2), 0 1px 2px rgba(0, 0, 0, 0.3);
+}
