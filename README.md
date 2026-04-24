@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="src/assets/mainlogo.png" width="300" />
+</div>
+
 # HabboConcept - Official Homepage Redesign
 
 HabboConcept is a modern, high-performance redesign of the official Habbo homepage. Built with React and Vite, this project serves as a premium UI/UX overhaul focusing on a sleek dark aesthetic and smooth hotel transitions.
@@ -35,6 +39,12 @@ HabboConcept is a modern, high-performance redesign of the official Habbo homepa
 
 ## Deployment
 Build the production-ready bundle using `npm run build`. The generated `dist` folder can be deployed to any static hosting provider such as Vercel, Netlify, or GitHub Pages.
+
+## Contributing
+Feel free to fork this project, open issues, or submit pull requests. If you have any ideas to improve the design or add new features, your contributions are welcome!
+
+## License
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 *HabboConcept is a non-commercial project and not affiliated with Sulake. This is a design concept for the official Habbo homepage.*
