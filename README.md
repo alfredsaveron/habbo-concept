@@ -1,73 +1,40 @@
-# React + TypeScript + Vite
+# HabboConcept - Modern Fansite UI
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a modern, dark-themed fansite concept for Habbo. Built with React + Vite to be super fast and clean. It's not just a home page, it's a full hotel experience with News, Photos, Rooms, and Staff directories.
 
-Currently, two official plugins are available:
+## Previews
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Check out how the hotel looks:
 
-## React Compiler
+### Home Page
+![Home](repo/images/home.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### News & Articles
+![News](repo/images/news.png)
 
-## Expanding the ESLint configuration
+### Photo Gallery
+![Photos](repo/images/photos.png)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Fansites Directory
+![Fansites](repo/images/fansite.png)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Staff Team
+![Staff](repo/images/staff.png)
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Tech Stuff
+*   **React + Vite** - cuz its fast as hell
+*   **Lucide React** - for those crisp icons (u need this or icons wont show up lol)
+*   **Vanilla CSS** - keeping it real, no tailwind clutter here
+*   **React Router** - for smooth hotel transitions
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## How to run this locally
+1. Clone the repo
+2. Run `npm install` (dont forget this part)
+3. Run `npm run dev` to start the local hotel
+4. Open `http://localhost:5173` and enjoy
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Deployment
+U can just run `npm run build` and throw the `dist` folder to Vercel, Netlify or whatever u use. Its a static site basically.
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*HabboConcept is a non-commercial project and not affiliated with Sulake.*

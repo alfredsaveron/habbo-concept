@@ -28,7 +28,7 @@
 .loader-logo img {
   width: 100%;
   height: auto;
-  filter: drop-shadow(0 0 7px #fecd00);
+  filter: drop-shadow(0 0 4px #fecd00);
 }
 
 .loader-bar-container {
