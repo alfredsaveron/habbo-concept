@@ -68,7 +68,6 @@
   }
 }
 
-/* Exit animation */
 .loader-fade-out {
   opacity: 0;
   transform: scale(1.05);
