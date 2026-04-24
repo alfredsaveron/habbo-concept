@@ -287,6 +287,37 @@
   text-decoration: underline;
 }
 
+.social-sidebar-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.social-sidebar-item {
+  height: 50px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  color: #555;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.social-sidebar-item:hover {
+  color: #fff;
+  transform: translateY(-3px);
+}
+
+.social-sidebar-item.fb:hover { background-color: #3b5998; }
+.social-sidebar-item.twitter:hover { background-color: #1DA1F2; }
+.social-sidebar-item.youtube:hover { background-color: #ff0000; }
+.social-sidebar-item.instagram:hover { 
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285aeb 90%);
+}
+
 .badges-sidebar-container {
   background-color: #101010;
   border-radius: 8px;

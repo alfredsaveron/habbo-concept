@@ -151,9 +151,23 @@ export default function MainContent() {
           <div className="section-header" style={{ marginTop: '30px' }}>
             <h2 className="section-title">SOCIAL MEDIA</h2>
           </div>
-          <div className="sidebar-box social-sidebar">
-            <p>Join our Discord server for updates!</p>
+          <div className="sidebar-box social-sidebar-box">
+            <div className="social-sidebar-grid">
+              <a href="https://www.facebook.com/Habbo" target="_blank" rel="noopener noreferrer" className="social-sidebar-item fb">
+                <i className="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://twitter.com/Habbo" target="_blank" rel="noopener noreferrer" className="social-sidebar-item twitter">
+                <i className="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.youtube.com/user/Habbo" target="_blank" rel="noopener noreferrer" className="social-sidebar-item youtube">
+                <i className="fab fa-youtube"></i>
+              </a>
+              <a href="https://www.instagram.com/habboofficial" target="_blank" rel="noopener noreferrer" className="social-sidebar-item instagram">
+                <i className="fab fa-instagram"></i>
+              </a>
+            </div>
           </div>
+
         </div>
 
       </div>

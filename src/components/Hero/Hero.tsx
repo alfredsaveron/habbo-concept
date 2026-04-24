@@ -1,4 +1,5 @@
 import './Hero.css'
+import { Link } from 'react-router-dom'
 
 export default function Hero() {
   return (
@@ -6,7 +7,9 @@ export default function Hero() {
       <div className="hero-banner-container">
 
         <div className="banner-left">
-          <img src="/src/assets/mainlogo.png" alt="HabboConcept" className="banner-logo" />
+          <Link to="/">
+            <img src="/src/assets/mainlogo.png" alt="HabboConcept" className="banner-logo" />
+          </Link>
         </div>
 
         <div className="banner-right">
