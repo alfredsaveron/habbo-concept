@@ -2,28 +2,14 @@
   <img src="src/assets/mainlogo.png" width="300" />
 </div>
 
+<img src="repo/images/pre1.png" width="1000" />
+
 # HabboConcept - Official Homepage Redesign
 
 HabboConcept is a modern, high-performance redesign of the official Habbo homepage. Built with React and Vite, this project serves as a premium UI/UX overhaul focusing on a sleek dark aesthetic and smooth hotel transitions.
 
-## Previews
+<img src="repo/images/pre2.png" width="1000"/>
 
-<div align="center">
-  <h3>Home Page</h3>
-  <img src="repo/images/home.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
-
-  <h3>News & Articles</h3>
-  <img src="repo/images/news.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
-
-  <h3>Photo Gallery</h3>
-  <img src="repo/images/photos.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
-
-  <h3>Fansites Directory</h3>
-  <img src="repo/images/fansite.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
-
-  <h3>Staff Team</h3>
-  <img src="repo/images/staff.png" width="800" style="border-radius: 12px; margin-bottom: 20px;" />
-</div>
 
 ## Technical Stack
 *   **React + Vite**: High-performance development and optimized builds.
