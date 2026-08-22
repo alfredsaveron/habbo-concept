@@ -239,13 +239,15 @@
   padding: 20px;
   border-radius: 8px;
   margin-bottom: 20px;
+  border: none;
+  outline: none;
+  box-shadow: none;
 }
 
 .safety-box {
   display: flex;
   gap: 15px;
   align-items: center;
-  border-right: 3px solid #4ade80;
 }
 
 .safety-text {
@@ -255,7 +257,7 @@
 }
 
 .safety-text a {
-  color: #4ade80;
+  color: #2E4D38;
   font-weight: 700;
   text-decoration: none;
 }
@@ -268,7 +270,6 @@
   display: flex;
   gap: 15px;
   align-items: center;
-  border-right: 3px solid #4cbfe8;
 }
 
 .parents-text {
@@ -278,7 +279,7 @@
 }
 
 .parents-text a {
-  color: #4cbfe8;
+  color: #2D4F5E;
   font-weight: 700;
   text-decoration: none;
 }
@@ -294,21 +295,29 @@
 }
 
 .social-sidebar-item {
-  height: 50px;
+  aspect-ratio: 1 / 1;
+  width: 100%;
   background-color: rgba(255, 255, 255, 0.05);
   border-radius: 8px;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   color: #555;
   transition: all 0.2s ease;
   text-decoration: none;
 }
 
+.social-sidebar-item i {
+  transition: transform 0.2s ease;
+}
+
 .social-sidebar-item:hover {
   color: #fff;
-  transform: translateY(-3px);
+}
+
+.social-sidebar-item:hover i {
+  transform: scale(1.18);
 }
 
 .social-sidebar-item.fb:hover { background-color: #3b5998; }
@@ -322,7 +331,7 @@
   background-color: #101010;
   border-radius: 8px;
   overflow: hidden;
-  border-right: 3px solid #7c4dff;
+  padding: 8px 12px;
 }
 
 .badges-list {
@@ -332,14 +341,21 @@
 
 .badge-item {
   display: flex;
-  padding: 15px;
+  padding: 12px 6px;
   gap: 15px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+  position: relative;
   transition: background-color 0.2s;
+  border-radius: 6px;
 }
 
-.badge-item:last-child {
-  border-bottom: none;
+.badge-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 6px;
+  right: 6px;
+  height: 1px;
+  background-color: #151515;
 }
 
 .badge-item:hover {

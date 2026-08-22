@@ -29,7 +29,8 @@
   background-color: #101010;
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: none;
+  outline: none;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
 }
 
@@ -65,7 +66,8 @@
   display: flex;
   align-items: center;
   gap: 15px;
-  border: 1px solid rgba(255, 255, 255, 0.03);
+  border: none;
+  outline: none;
   transition: transform 0.2s;
 }
 
@@ -83,7 +85,8 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: none;
+  outline: none;
   flex-shrink: 0;
 }
 
@@ -113,7 +116,8 @@
   background-color: #101010;
   padding: 20px;
   border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: none;
+  outline: none;
 }
 
 .sidebar-info-text {

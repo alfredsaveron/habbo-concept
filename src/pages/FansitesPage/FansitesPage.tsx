@@ -66,8 +66,7 @@ export default function FansitesPage() {
               You can check out our <a href="https://help.habbo.com/hc/en-us/articles/360011512480-Habbo-Fansite-Policy" target="_blank" rel="noopener noreferrer">Fansite Policy</a> for more information!
             </p>
             <p className="hero-disclaimer">
-              Always remember to keep your Habbo login details separate and private!
-              NEVER use them to register on any other sites.
+              Always remember to keep your Habbo login details completely separate, secure, and private. NEVER share your password or use your Habbo account credentials to register on any third-party fansites, forums, or external services. Sulake and Habbo staff members will never ask for your password.
             </p>
           </div>
 
@@ -80,7 +79,7 @@ export default function FansitesPage() {
           </div>
           <div className="sidebar-box safety-box">
             <div className="safety-icon-wrapper">
-              <ShieldCheck size={32} color="#4ade80" />
+              <ShieldCheck size={32} color="#2E4D38" />
             </div>
             <p className="safety-text">
               Protect yourself with awareness! <a href="https://www.habbo.com/playing-habbo/safety" target="_blank" rel="noopener noreferrer">Learn how</a> to stay safe on the internet.
@@ -92,7 +91,7 @@ export default function FansitesPage() {
           </div>
           <div className="sidebar-box parents-box">
             <div className="safety-icon-wrapper">
-              <Info size={32} color="#4cbfe8" />
+              <Info size={32} color="#2D4F5E" />
             </div>
             <p className="parents-text">
               Curious about the tools that ensure our users can have fun in a safe environment?

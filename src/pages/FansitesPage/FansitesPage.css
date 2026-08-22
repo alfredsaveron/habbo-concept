@@ -40,7 +40,7 @@
 
 .fansite-preview-card:hover {
   transform: translateY(-5px);
-  border-color: #4cbfe8;
+  border-color: #ef4444;
 }
 
 .fansite-preview-card img {
@@ -93,11 +93,10 @@
 
 .hero-disclaimer {
   color: #888;
-  font-style: italic;
   font-size: 0.9rem;
   padding: 15px;
-  background-color: rgba(255, 255, 255, 0.02);
-  border-left: 3px solid #ef4444;
+  background-color: #101010;
+  border-left: 3px solid #5E2B2B;
   border-radius: 4px;
 }
 

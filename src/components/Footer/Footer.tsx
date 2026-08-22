@@ -5,9 +5,7 @@ export default function Footer() {
   return (
     <footer className="footer">
       <div className="footer-container">
-
         <div className="footer-divider"></div>
-
         <div className="footer-row main-row">
           <div className="footer-left">
             <p className="copyright">© <a href="https://github.com/alfredsaveron/habbo-concept" target="_blank" rel="noopener noreferrer" className="footer-brand-link">HabboConcept</a> 2026. All rights reserved.</p>

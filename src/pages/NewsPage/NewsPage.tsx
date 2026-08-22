@@ -93,7 +93,7 @@ export default function NewsPage() {
           </div>
           <div className="sidebar-box safety-box">
             <div className="safety-icon-wrapper">
-              <ShieldCheck size={32} color="#4ade80" />
+              <ShieldCheck size={32} color="#2E4D38" />
             </div>
             <p className="safety-text">
               Protect yourself with awareness! <a href="https://www.habbo.com/playing-habbo/safety" target="_blank" rel="noopener noreferrer">Learn how</a> to stay safe on the internet.
@@ -113,7 +113,6 @@ export default function NewsPage() {
                   <div className="badge-details">
                     <div className="badge-name-row">
                       <span className="badge-name">{badge.name.trim()}</span>
-                      <span className="badge-tag">COM</span>
                     </div>
                     <div className="badge-time">
                       <Clock size={12} /> {formatTimeAgo(badge.created_at)}
@@ -129,7 +128,7 @@ export default function NewsPage() {
           </div>
           <div className="sidebar-box parents-box">
             <div className="safety-icon-wrapper">
-              <Info size={32} color="#4cbfe8" />
+              <Info size={32} color="#2D4F5E" />
             </div>
             <p className="parents-text">
               Curious about the tools that ensure our users can have fun in a safe environment? 

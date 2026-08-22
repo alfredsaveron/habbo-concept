@@ -1,8 +1,8 @@
 .navbar {
   background-color: #050505;
   width: 100%;
-  border-bottom: 1px solid #000000;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+  border-bottom: 1px solid #050505;
+  box-shadow: none;
 }
 
 .navbar-container {

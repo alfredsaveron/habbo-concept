@@ -16,27 +16,32 @@ function App() {
   const location = useLocation();
   const [isLoading, setIsLoading] = useState(false);
   const [isFading, setIsFading] = useState(false);
+  const [isInitialLoad, setIsInitialLoad] = useState(true);
 
   useEffect(() => {
     setIsLoading(true);
     setIsFading(false);
+
+    const isFirst = isInitialLoad;
+    const duration = isFirst ? 1100 : 450;
 
     const loadTimer = setTimeout(() => {
       setIsFading(true);
 
       const unmountTimer = setTimeout(() => {
         setIsLoading(false);
-      }, 500);
+        if (isFirst) setIsInitialLoad(false);
+      }, 200);
 
       return () => clearTimeout(unmountTimer);
-    }, 800);
+    }, duration);
 
     return () => clearTimeout(loadTimer);
   }, [location.pathname]);
 
   return (
     <div className="app">
-      {isLoading && <Loader isFading={isFading} />}
+      {isLoading && <Loader isFading={isFading} isInitial={isInitialLoad} />}
 
       <Hero />
       <NavBar />

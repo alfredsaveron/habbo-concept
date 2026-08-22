@@ -60,10 +60,10 @@ export default function StaffPage() {
 
   const getCategoryColor = (cat: string) => {
     switch (cat) {
-      case 'Management': return '#851010ff';
-      case 'Development': return '#4e1ca5ff';
-      case 'Creative': return '#183c8bff';
-      case 'Community': return '#8b4f09ff';
+      case 'Management': return '#5E2B2B';
+      case 'Development': return '#44355E';
+      case 'Creative': return '#2D425E';
+      case 'Community': return '#5E4226';
       default: return '#374151';
     }
   };
@@ -133,14 +133,13 @@ export default function StaffPage() {
           <div className="section-header" style={{ marginTop: '30px' }}>
             <h2 className="section-title">PARENTS' GUIDE</h2>
           </div>
-          <div className="sidebar-box parents-box">
-            <div className="safety-icon-wrapper">
-              <Info size={32} color="#4cbfe8" />
+          <div className="sidebar-box recognition-box" style={{ marginTop: '20px' }}>
+            <div className="recognition-content">
+              <Info size={32} color="#2D4F5E" />
+              <p className="sidebar-info-text">
+                Got questions regarding our user protection policies? Check the <a href="https://help.habbo.com/hc/en-us/sections/204788228-Information-for-Parents" target="_blank" rel="noopener noreferrer" style={{ color: '#2D4F5E', fontWeight: 'bold' }}>Parents' Guide</a>.
+              </p>
             </div>
-            <p className="parents-text">
-              Curious about the tools that ensure our users can have fun in a safe environment?
-              See our <a href="https://help.habbo.com/hc/en-us/sections/204788228-Information-for-Parents" target="_blank" rel="noopener noreferrer">Parents' Guide</a>.
-            </p>
           </div>
 
         </div>
