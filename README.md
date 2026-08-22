@@ -1,8 +1,4 @@
-<div align="center">
-  <img src="src/assets/mainlogo.png" width="300" />
-</div>
-
-<img src="repo/images/pre1.png" width="1000" />
+<img src="repo/images/mainbanner.png" width="1000" />
 
 # HabboConcept - Official Homepage Redesign
 
@@ -31,6 +27,11 @@ Feel free to fork this project, open issues, or submit pull requests. If you hav
 
 ## License
 This project is licensed under the [MIT License](LICENSE).
+
+<div align="center">
+  <img src="src/assets/mainlogo.png" width="300" />
+</div>
+
 
 ---
 *HabboConcept is a non-commercial project and not affiliated with Sulake. This is a design concept for the official Habbo homepage.*
