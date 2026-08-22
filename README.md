@@ -4,9 +4,6 @@
 
 HabboConcept is a modern, high-performance redesign of the official Habbo homepage. Built with React and Vite, this project serves as a premium UI/UX overhaul focusing on a sleek dark aesthetic and smooth hotel transitions.
 
-<img src="repo/images/pre2.png" width="1000"/>
-
-
 ## Technical Stack
 *   **React + Vite**: High-performance development and optimized builds.
 *   **Lucide React**: Professional vector icons for a crisp UI.
